@@ -1,0 +1,11 @@
+# Compiled binaries
+student_management_system
+a.out
+*.o
+
+# Runtime data
+studentRecord.txt
+
+# Editor / OS files
+.vscode/
+.DS_Store
